@@ -1,18 +1,6 @@
 # 穗丰粮仓 · 米面杂粮批发管理平台
 
-基于现有 SpringBoot 项目架构（Spring Boot 3.5 + JdbcTemplate/MyBatis 风格 + MySQL + Vue3 + Element Plus）构建，参照所提供截图的界面样式，行业改为**米面杂粮批发售卖**。所有页面数据全部真实建表存储。
-
-## 仓库说明
-
-本仓库为**纯源码**工程仓库。以下内容**不入库**（见 `.gitignore`）：
-
-- 业务数据 `02_data.sql` —— 由 `backend/.../db/gen_data.py` 本地生成
-- 账号数据 `sys_account`（含登录密码）—— 部署脚本现场创建
-- 构建产物 `backend/target/`、`frontend/dist/`、`frontend/node_modules/`
-- 本地部署产物目录 `liulizhifu/app|web|db`
-
-`03_base_config.sql` 入库，但它只含**应用配置**（角色 / 菜单 / 角色-菜单关联），不含业务数据或账号。
-
+基于现有 SpringBoot 项目架构（Spring Boot 3.5 + JdbcTemplate/MyBatis 风格 + MySQL + Vue3 + Element Plus）构建
 ## 快速启动（本地开发）
 
 ```bash
